@@ -24,4 +24,12 @@ Additional FB Services - Sharing on other Social media platform like Twitter, In
 
 ### UI Mock-Up Screen
 
+> LOGIN Page
+
+![Login page](https://github.com/shivanipathak/PhotoAlbum_By_Categorization_UsingGCV/blob/main/images/WhatsApp%20Image%202021-03-30%20at%208.22.09%20PM.jpeg)
+
+> Album
+
+![Album ](https://github.com/shivanipathak/PhotoAlbum_By_Categorization_UsingGCV/blob/main/images/Screen%20Shot%202021-03-30%20at%208.53.30%20PM.png)
+
  
