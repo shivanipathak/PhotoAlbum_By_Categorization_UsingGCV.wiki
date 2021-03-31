@@ -17,28 +17,11 @@ Additional FB Services - Sharing on other Social media platform like Twitter, In
 ### Application Workflow:
 
 1. Login to the Facebook user account and retrieve user photos for specific date range.
-2. Retrieved photos will be 
-We will then store Then it verifies if uploaded picture is stored in google Datastore or not. If it’s not present then it’ll send it to Google Cloud Vision API.
- and store to Google data storage.
-3. Detect and recognize the places, objects, animals using Google Vision Api suggests where the user has been orthe userhas visited
-Analyze the stored photo and return the labels.
-Compare the photos which have similar labels
-Provide a score for each photo.
-Provide a list of categories for the posted photos together with the score.
-Present the analysis result to the user.
-1. From the Facebook app, the user can retrieve photos.
-2. The retrieved photos without any URL will be directly stored in Google Datastore.
-3. And the remaining photos will be sent to Google SaaS Computer Vision API and the resultant output will be stored in a data structure hash.
-4. The hash will also be stored in Google Datastore.
+2. Retrieved photos should be present in google Datastore. Otherwise, it’ll sent to Google Cloud Vision API whose results will be stored in the Google Datastore.
+3. Analyze and recognize the background of the user's images using Google Vision API which would suggests where the places the user has visited.
+4. Depending upon the image properties, we will create album of specific time period.
 5. The result page displays the photo album depending on different categories depending on window of start and end date.
 
-
-Database - Google DataStore
-
-Image Source - Facebook user's account
-
-Computer Vision - Google SaaS Computer Vision
-
-FB Application feature - Sorting images to filter out images with crowd
+### UI Mock-Up Screen
 
  
