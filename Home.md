@@ -15,7 +15,7 @@ FB Application feature - Image sorting and viewing in different categories
 ### Application Workflow:
 
 1. Login to the Facebook user account and retrieve user photos for specific date range.
-2. Retrieved photos should be present in google Datastore. Otherwise, it’ll sent to Google Cloud Vision API whose results will be stored in the Google Datastore.
+2. Retrieved photos will be initially searched into Google Datastore. If not available it’ll be sent to Google Cloud Vision API whose results will be stored in the Google Datastore.
 3. Analyze and recognize the background of the user's images using Google Vision API which would suggests where the places the user has visited.
 4. Depending upon the image properties, we will create album of specific time period.
 5. The result page displays the photo album depending on different categories depending on window of start and end date.
