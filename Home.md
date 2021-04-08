@@ -12,8 +12,6 @@ Computer Vision - Google SaaS Computer Vision
 
 FB Application feature - Image sorting and viewing in different categories
 
-Additional FB Services - Sharing on other Social media platform like Twitter, Instagram
-
 ### Application Workflow:
 
 1. Login to the Facebook user account and retrieve user photos for specific date range.
