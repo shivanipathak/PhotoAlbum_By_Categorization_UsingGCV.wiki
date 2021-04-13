@@ -20,6 +20,27 @@ FB Application feature - Image sorting and viewing in different categories
 4. Depending upon the image properties, we will create album.
 5. The result page displays the photo album depending on different categories.
 
+### Implementation:
+
+We will categorize photos into following categories by using:
+
+Place: We will categorize landmarks and normal images with just places in it. To categorize into landmark we will be using the information given in "landmarkAnnotations" array of the response of the google vision API which comes only when any landmark is present in the image. 
+
+Thing: This folder will include images of objects like a table or ball etcThis information is available is "localizedObjectAnnotations" array of the google vision API response. 
+
+Animals : This folder will have images of only Animals . We will have predefined data set of name of animals that can be identified by our application. We will be using "objects" and "labels" for this categorization. 
+
+Landscape : This folder will include images of nature and landscape e.g mountains, valley, beach with no person present in the image. We aill be using information in "labelAnnotations" of the google vision API response. 
+
+People: If image has a person with different things or even with popular places. We will categorize those images into person folder. In this category we will also categorize images on the basis of number of people present in the image. If there are more than 3 people then it'll be moved to grouped people folder. Images with less than or equal to 3 people will be in separate folder. To achieve this we will be using information "Person" and "faces" information provided by google vision API. BY counting number of person in response we will be categorizing images. 
+
+We will be setting a priority to decide on the category:
+If response has "landmarkAnnotations" then image will definitely go to the landmarks folder.
+If It has faces and person in the response then it'll be categorized to People folder.
+If response do not have landmarks , faces , person field in Objects then it'll be categorized into landscape. 
+ 
+
+
 ### UI Mock-Up Screen
 
 > LOGIN Page
