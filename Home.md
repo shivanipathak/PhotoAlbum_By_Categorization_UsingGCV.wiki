@@ -55,7 +55,6 @@ If response do not have landmarks , faces , person field in Objects then it'll b
 ![Login page](https://github.com/shivanipathak/PhotoAlbum_By_Categorization_UsingGCV/blob/main/images/WhatsApp%20Image%202021-03-30%20at%208.22.09%20PM.jpeg)
 
 > Album
-
-![Album](https://github.com/shivanipathak/PhotoAlbum_By_Categorization_UsingGCV/blob/main/images/mock%20UI%20updated.png)
+![Album](https://github.com/shivanipathak/PhotoAlbum_By_Categorization_UsingGCV/blob/main/images/Screen%20Shot%202021-04-13%20at%2012.04.30%20AM.png)
 
  
