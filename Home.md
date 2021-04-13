@@ -22,19 +22,26 @@ FB Application feature - Image sorting and viewing in different categories
 
 ### Implementation:
 
-We will categorize photos into following categories by using:
+**We will categorize photos into following categories by using:**
 
-Place: We will categorize landmarks and normal images with just places in it. To categorize into landmark we will be using the information given in "landmarkAnnotations" array of the response of the google vision API which comes only when any landmark is present in the image. 
+**Place:** We will categorize landmarks and normal images with just places in it. To categorize into landmark we will be using the information given in "landmarkAnnotations" array of the response of the google vision API which comes only when any landmark is present in the image.
+![landmark](https://github.com/shivanipathak/PhotoAlbum_By_Categorization_UsingGCV/blob/main/images/Landmark.png)
+ 
 
-Thing: This folder will include images of objects like a table or ball etcThis information is available is "localizedObjectAnnotations" array of the google vision API response. 
+**Thing:** This folder will include images of objects like a table or ball etc. This information is available is "localizedObjectAnnotations" array of the google vision API response.
+![table](https://github.com/shivanipathak/PhotoAlbum_By_Categorization_UsingGCV/blob/main/images/thing.png)
+ 
 
-Animals : This folder will have images of only Animals . We will have predefined data set of name of animals that can be identified by our application. We will be using "objects" and "labels" for this categorization. 
+**Animals:** This folder will have images of only Animals . We will have predefined data set of name of animals that can be identified by our application. We will be using "objects" and "labels" for this categorization. 
+![animal](https://github.com/shivanipathak/PhotoAlbum_By_Categorization_UsingGCV/blob/main/images/animal.png)
 
-Landscape : This folder will include images of nature and landscape e.g mountains, valley, beach with no person present in the image. We aill be using information in "labelAnnotations" of the google vision API response. 
+**Landscape:** This folder will include images of nature and landscape e.g mountains, valley, beach with no person present in the image. We aill be using information in "labelAnnotations" of the google vision API response. 
+![landscape](https://github.com/shivanipathak/PhotoAlbum_By_Categorization_UsingGCV/blob/main/images/nature.png)
 
-People: If image has a person with different things or even with popular places. We will categorize those images into person folder. In this category we will also categorize images on the basis of number of people present in the image. If there are more than 3 people then it'll be moved to grouped people folder. Images with less than or equal to 3 people will be in separate folder. To achieve this we will be using information "Person" and "faces" information provided by google vision API. BY counting number of person in response we will be categorizing images. 
+**People:** If image has a person with different things or even with popular places. We will categorize those images into person folder. In this category we will also categorize images on the basis of number of people present in the image. If there are more than 3 people then it'll be moved to grouped people folder. Images with less than or equal to 3 people will be in separate folder. To achieve this we will be using information "Person" and "faces" information provided by google vision API. BY counting number of person in response we will be categorizing images. 
+![people](https://github.com/shivanipathak/PhotoAlbum_By_Categorization_UsingGCV/blob/main/images/people.png)
 
-We will be setting a priority to decide on the category:
+**We will be setting a priority to decide on the category:**
 If response has "landmarkAnnotations" then image will definitely go to the landmarks folder.
 If It has faces and person in the response then it'll be categorized to People folder.
 If response do not have landmarks , faces , person field in Objects then it'll be categorized into landscape. 
