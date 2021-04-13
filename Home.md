@@ -35,7 +35,7 @@ FB Application feature - Image sorting and viewing in different categories
 **Animals:** This folder will have images of only Animals . We will have predefined data set of name of animals that can be identified by our application. We will be using "objects" and "labels" for this categorization. 
 ![animal](https://github.com/shivanipathak/PhotoAlbum_By_Categorization_UsingGCV/blob/main/images/animal.png)
 
-**Landscape:** This folder will include images of nature and landscape e.g mountains, valley, beach with no person present in the image. We aill be using information in "labelAnnotations" of the google vision API response. 
+**Landscape:** This folder will include images of nature and landscape e.g mountains, valley, beach with no person present in the image. We will be using information in "labelAnnotations" of the google vision API response. 
 ![landscape](https://github.com/shivanipathak/PhotoAlbum_By_Categorization_UsingGCV/blob/main/images/nature.png)
 
 **People:** If image has a person with different things or even with popular places. We will categorize those images into person folder. In this category we will also categorize images on the basis of number of people present in the image. If there are more than 3 people then it'll be moved to grouped people folder. Images with less than or equal to 3 people will be in separate folder. To achieve this we will be using information "Person" and "faces" information provided by google vision API. BY counting number of person in response we will be categorizing images. 
