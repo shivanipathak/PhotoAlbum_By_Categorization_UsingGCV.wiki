@@ -22,7 +22,7 @@ FB Application feature - Image sorting and viewing in different categories
 
 ### Implementation:
 
-**We will categorize photos into following categories by using:**
+**We will categorize photos into following categories by using response from google vision API:**
 
 **Place:** We will categorize landmarks and normal images with just places in it. To categorize into landmark we will be using the information given in "landmarkAnnotations" array of the response of the google vision API which comes only when any landmark is present in the image.
 ![landmark](https://github.com/shivanipathak/PhotoAlbum_By_Categorization_UsingGCV/blob/main/images/Landmark.png)
