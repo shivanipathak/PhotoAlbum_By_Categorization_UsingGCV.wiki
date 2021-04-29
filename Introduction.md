@@ -1,0 +1,3 @@
+#  Photo Album Categorization Using Google Cloud Vision
+
+This social networking application is built on top of Facebook using Google Computer Vision. The purpose of this web application is to fetch photos of the user from their Facebook account and analyze the user photo category using Google SaaS computer vision APIs. These APIs would create different labels of images and store them in Google DataStore along with URLs of respective images. Based upon these labels the app would compare the relative information such as the background of the image or the scenario of the image and create an album of the user describing the places they have been to in that period of time.
