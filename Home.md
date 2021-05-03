@@ -2,7 +2,7 @@
 
 ## Topic: PhotoAlbum_By_Categorization_UsingGCV
 
-This social networking application is based upon Facebook and Google Computer Vision. The purpose is to fetch photos of the user from their Facebook account based upon a certain date range and analyze the user photo category using Google SaaS computer vision APIs. These APIs would create different labels of images and store them in Google DataStore along with URLs of respective images. Based upon these labels the app would compare the relative information such as background of the image or the scenario of the image and create an album of the user describing the places they have been to in that period of time.
+This social networking application is based upon Facebook and Google Computer Vision. The purpose is to fetch photos of the user from their Facebook account and analyze the user photo category using Google SaaS computer vision APIs. These APIs would create different labels of images and store them in Google DataStore along with URLs of respective images. Based upon these labels the app would compare the relative information such as the background of the image or the scenario of the image and create an album of the user describing the places they have been to. We will include a search option that will show images based upon Label search.
 
 Database - Google DataStore
 
