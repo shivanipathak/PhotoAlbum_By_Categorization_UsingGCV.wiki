@@ -68,6 +68,8 @@ Lastly, if  the image doesn't fall under any of the above categories then  it wi
 
 ![](https://github.com/shivanipathak/PhotoAlbum_By_Categorization_UsingGCV/blob/main/images/Anu_page9.png)
 
+> Results on searching the above keyword
+
 ![](https://github.com/shivanipathak/PhotoAlbum_By_Categorization_UsingGCV/blob/main/images/Anu_page10.png)
 
  
